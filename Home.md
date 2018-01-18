@@ -1,3 +1,5 @@
+
+***
 Fdf is a school project.
 It was the opportunity for me to discover coding graphics, more specifically with the MinilibX library.
 
